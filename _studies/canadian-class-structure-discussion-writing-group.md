@@ -10,13 +10,13 @@ sessions:
   - date: 2026-11-15
   - date: 2026-12-06
     title: "Capital Vol 3, Ch 16: Commercial Capital"
-  - date: 2026-12-20
+  - date: 2026-12-19
     title: "Capital Vol 3, Ch 17: Commercial Profit"
-  - date: 2027-01-03
+  - date: 2027-01-02
     title: "Capital Vol 3, Ch 18 + 19: Turnover of Commercial Capital +
       Money-Dealing Capital "
   - title: "Capital Vol 3, Ch 20: Historical Facts about Merchant's Capital"
-    date: 2027-01-17
+    date: 2027-01-16
 author: People's University Committee
 image: /website/assets/images/heading-5-.png
 summary: What is class, and who makes up the different classes in Canada? This
@@ -32,11 +32,13 @@ layout: default
 **Canadian Class Structure**\
 **Discussion and Writing Group**
 
-📆 Sundays every 2 weeks\
-⏰ 11am - 1pm ([Add to calendar](https://calendar.google.com/calendar/u/2?cid=Y18zNjk5MGI1MzRmNGU2MDVhNWRkZDg2ODQ0MWUxYTA4YjQxOTU5NDgxZWEzZmJkY2Y2ZTBhNTRiNDU4MjEwNjllQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)) \
-📍 [VPL Central Branch](https://maps.app.goo.gl/y1Ybt8VcsH3FVu2b9), L4 North (492) Meeting Room
+📆 Saturdays every 2 weeks\
+⏰ 4pm - 6pm ([Add to calendar](https://calendar.google.com/calendar/u/2?cid=Y18zNjk5MGI1MzRmNGU2MDVhNWRkZDg2ODQ0MWUxYTA4YjQxOTU5NDgxZWEzZmJkY2Y2ZTBhNTRiNDU4MjEwNjllQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)) \
+📍 [VPL Central Branch](https://maps.app.goo.gl/y1Ybt8VcsH3FVu2b9)
 
 What is class, and who makes up the different classes in Canada? This biweekly discussion and writing group will work through that question together. Every two weeks, we’ll discuss an assigned reading, work through disagreements, ask questions, and apply what we’ve learned in a collaborative writing session. **Our goal is to produce a paper on Canada’s class structure.** This is an opportunity to put political-economic theory into practice and contribute to a scientific understanding of the balance of forces in our society.
+
+Use [this link](https://chat.whatsapp.com/CXeTQsnXf0c4v9u5ZgEpE8?s=cl&p=a&iam=2) to request to join our WhatsApp Group.
 
 Access our session notes, writing exercises and discussion questions in [this Google Doc](https://docs.google.com/document/d/1fvHvHnBrVLqk9-w1UJJCwFL6XI1HeFK5OqEc7uAr7sE/edit?tab=t.iu92uwof8s8w). Access is granted to attendees only. 
 
@@ -45,9 +47,9 @@ Access our session notes, writing exercises and discussion questions in [this Go
 *Understanding commercial and money-dealing capital*
 
 * 6 Dec 2026: Capital Vol 3, Ch 16: Commercial Capital by Karl Marx
-* 20 Dec 2026: Capital Vol 3, Ch 17: Commercial Profit by Karl Marx
-* 3 Jan 2027: Capital Vol 3, Ch 18 + 19: Turnover of Commercial Capital + Money-Dealing Capital 
-* 17 Jan 2027: Capital Vol 3, Ch 20: Historical Facts about Merchant's Capital
+* 19 Dec 2026: Capital Vol 3, Ch 17: Commercial Profit by Karl Marx
+* 2 Jan 2027: Capital Vol 3, Ch 18 + 19: Turnover of Commercial Capital + Money-Dealing Capital 
+* 16 Jan 2027: Capital Vol 3, Ch 20: Historical Facts about Merchant's Capital
 
 *Past Capital Volume 1 Readings*
 
