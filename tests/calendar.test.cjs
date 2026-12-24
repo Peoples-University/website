@@ -302,7 +302,7 @@ assert.equal(visibleUpcomingTags.filter(series => series === 'organizer-school-f
 for (const page of [html, cinema]) {
   assert.equal((page.match(/<ul class="cinema-tasks">[\s\S]*?<\/ul>/)[0].match(/<li>/g) || []).length, 5);
   assert(page.includes('Other suggested ways to contribute'));
-  assert(page.includes('peoplesuniversityproject@sfpirg.ca'));
+  assert(page.includes('peoplesuniversity@sfpirg.ca'));
 }
 console.log('Calendar: dates, navigation, empty months, leap year, Vancouver timezone and links passed.');
 console.log('Content: event headings, Cinema membership, seven screenings and latest main updates passed.');
