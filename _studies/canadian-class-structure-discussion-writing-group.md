@@ -2,7 +2,7 @@
 title: Canadian Class Structure - Discussion + Writing Group
 date: 2026-09-24T12:00:00.000-07:00
 event_date: 2026-10-04
-time: 11am - 1pm
+time: 4pm - 6pm
 location: VPL Central Branch, Level 6 North (690) Meeting Room
 sessions:
   - date: 2026-10-18

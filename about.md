@@ -59,7 +59,7 @@ General members of the People’s University Project(PUP) are members that are i
 4. **Interested in attending PUP events**. Expected to attend 2-3 events of PUP per year OR one course hosted by PUP per year.
 
    * This can include the courses done by PUC, such as Organizer School, Code against the Machine & course Political Economy
-5. Can **make proposals** to PUP
+5. Can **[make proposals](/website/proposals/)** to PUP
 6. Can **request to attend PUP meetings**
 7. Are encouraged to join working groups focused on **position papers** where they can contribute insights, offer critical feedback, or assume responsibility for **scientific investigation** and the drafting of specific sections.
 8. Can **access materials produced by PUC if requested**.

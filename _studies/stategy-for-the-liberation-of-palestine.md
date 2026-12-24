@@ -1,5 +1,5 @@
 ---
-title: Stategy for the Liberation of Palestine
+title: Strategy for the Liberation of Palestine
 date: 2026-03-30T18:00:00.000-07:00
 author: People's University Committee
 image: /website/assets/images/screenshot-2026-09-12-002442.png
