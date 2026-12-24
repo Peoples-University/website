@@ -5,6 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f4f3f1">
   <meta name="description" content="{{ page.summary | default: page.intro | default: 'Collective study, political education, and organizing in Greater Vancouver. Explore the People’s University Project.' | strip_html | normalize_whitespace | escape }}">
+  {% assign share_description = page.summary | default: page.intro | default: 'Collective study, political education, and organizing in Greater Vancouver. Explore the People’s University Project.' | strip_html | normalize_whitespace %}
+  {% assign share_image = page.image | default: '/assets/images/about.png' %}
+  {% unless share_image contains '://' %}
+    {% assign share_image = share_image | remove_first: site.baseurl | absolute_url %}
+  {% endunless %}
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:title" content="{% if page.title %}{{ page.title | escape }} | {% endif %}The People's University Project">
+  <meta property="og:description" content="{{ share_description | escape }}">
+  <meta property="og:image" content="{{ share_image | escape }}">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="{{ share_image | escape }}">
   <title>{% if page.title %}{{ page.title | escape }} | {% endif %}The People's University Project</title>
   <link rel="icon" href="{{ '/assets/PUP%20Logo2.png' | relative_url }}">
   <link rel="preconnect" href="https://fonts.googleapis.com">

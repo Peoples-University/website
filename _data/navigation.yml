@@ -1,6 +1,9 @@
 - title: About
   url: /about.html
   section: about
+- title: Propose a topic
+  url: /proposals/
+  section: proposals
 - title: Journal
   url: /journal/
   section: articles

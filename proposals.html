@@ -1,0 +1,45 @@
+---
+layout: base
+title: Propose a topic
+permalink: /proposals/
+summary: Tell the People's University Committee what you would like to study or organize together.
+---
+<div class="shell proposal-page">
+  <header class="collection-header">
+    <p class="eyebrow">Get involved</p>
+    <h1>Propose a topic</h1>
+    <p class="section-copy">What would you like to learn, research, or discuss with the People's University Project? Send your idea to the People's University Committee. You do not need to have a finished plan.</p>
+  </header>
+
+  <form class="proposal-form" id="proposal-form" data-endpoint="{% if site.proposal_endpoint != empty and site.proposal_turnstile_sitekey != empty %}{{ site.proposal_endpoint | escape }}{% endif %}">
+    <p class="proposal-note">Fields marked <span aria-hidden="true">*</span> are required.</p>
+    <div class="proposal-field"><label for="proposal-name">Name <span aria-hidden="true">*</span></label><input id="proposal-name" name="Name" autocomplete="name" required></div>
+    <div class="proposal-field"><label for="proposal-contact">Email or phone number <span aria-hidden="true">*</span></label><input id="proposal-contact" name="Email or phone number" autocomplete="email" required></div>
+    <div class="proposal-field"><label for="proposal-topic">What topic or subject would you like to learn about? <span aria-hidden="true">*</span></label><textarea id="proposal-topic" name="Topic or subject" rows="3" required></textarea></div>
+    <div class="proposal-field"><label for="proposal-why">Why do you want to learn about this topic?</label><textarea id="proposal-why" name="Why this topic" rows="4"></textarea></div>
+    <div class="proposal-field"><label for="proposal-texts">Do you have any specific texts that you would like to research?</label><textarea id="proposal-texts" name="Texts to research" rows="3"></textarea></div>
+    <div class="proposal-field"><label for="proposal-help">How would you like the People's University Project to assist you with this?</label><textarea id="proposal-help" name="Assistance requested" rows="4"></textarea></div>
+    <fieldset class="proposal-field proposal-options"><legend>Are you interested in doing a public or invite-only event about this topic? (For example, a presentation, study group, or screening.)</legend>
+      <label><input type="radio" name="Interested in an event" value="Yes, public"> Yes, public</label>
+      <label><input type="radio" name="Interested in an event" value="Yes, invite-only"> Yes, invite-only</label>
+      <label><input type="radio" name="Interested in an event" value="Maybe"> Maybe</label>
+      <label><input type="radio" name="Interested in an event" value="No"> No</label>
+    </fieldset>
+    <div class="proposal-field"><label for="proposal-group">Are you part of a group, or are there others who will be pursuing this with you?</label><textarea id="proposal-group" name="Group or collaborators" rows="3"></textarea></div>
+    <div class="proposal-field"><label for="proposal-other">Other information you want us to know</label><textarea id="proposal-other" name="Other information" rows="4"></textarea></div>
+    {% if site.proposal_endpoint != empty and site.proposal_turnstile_sitekey != empty %}
+    <div class="cf-turnstile proposal-field" data-sitekey="{{ site.proposal_turnstile_sitekey | escape }}" data-action="proposal"></div>
+    {% if site.proposal_demo %}
+    <p class="proposal-note">Local demonstration. This submission will send a real email to Vivek's test inbox.</p>
+    {% else %}
+    <p class="proposal-note">Your proposal will be emailed to the People's University Committee. We will use your contact details to respond.</p>
+    {% endif %}
+    {% else %}
+    <p class="proposal-note">This opens your email app with your answers addressed to peoplesuniversity@sfpirg.ca and puc-core@sfpirg.ca. Review the message and press Send there.</p>
+    {% endif %}
+    <p class="proposal-status" id="proposal-status" role="status" aria-live="polite"></p>
+    <button class="button button-primary" type="submit">{% if site.proposal_endpoint != empty and site.proposal_turnstile_sitekey != empty %}Submit proposal{% else %}Prepare email to PUC{% endif %} <span aria-hidden="true">→</span></button>
+  </form>
+</div>
+{% if site.proposal_endpoint != empty and site.proposal_turnstile_sitekey != empty %}<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>{% endif %}
+<script src="{{ '/assets/js/proposals.js' | relative_url }}" defer></script>

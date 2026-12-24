@@ -1,0 +1,4 @@
+project_id = "puc-website"
+
+[functions.gmail]
+verify_jwt = false

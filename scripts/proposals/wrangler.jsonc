@@ -1,0 +1,8 @@
+{
+  "name": "puc-proposals",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "vars": {
+    "SITE_ORIGIN": "https://peoples-university.github.io"
+  }
+}

@@ -11,13 +11,18 @@ collections:
     output: true
 
 baseurl: "/website"
+url: "https://peoples-university.github.io"
 timezone: America/Vancouver
 # Legacy event pages use their upcoming event date as Jekyll's date.
 future: true
+# Set the public Turnstile site key to enable direct proposal submissions.
+proposal_endpoint: "https://eubjcsknvlzgyyyvwwks.supabase.co/functions/v1/gmail"
+proposal_turnstile_sitekey: "0x4AAAAAAG-gtvOz0pA3sOSR"
 exclude:
   - Gemfile.preview
   - Gemfile.preview.lock
   - scripts
+  - supabase
   - tests
   - README.md
   - vendor
