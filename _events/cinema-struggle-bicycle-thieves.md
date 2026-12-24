@@ -4,7 +4,7 @@ date: 2026-12-24
 event_date: "2027-01-17"
 series: cinema
 time: "2 PM – 5 PM"
-location: "Location to be announced"
+location: Multi-Purpose Theater, Room D1375, Emily Carr University, 520 E 1st Ave
 author: People's University Committee
 tags: []
 image: https://upload.wikimedia.org/wikipedia/en/2/20/Ladri3.jpg
@@ -23,6 +23,6 @@ In post-war Rome, Antonio finally finds a job that could help support his family
 
 Through this simple story, *Bicycle Thieves* brings us face to face with the pressures of poverty and unemployment. What happens when a family's survival depends on something so easily taken away? And how do these conditions shape the choices people are forced to make?
 
-Join us to watch the film and talk through these questions together. The screening runs from 2 to 5 PM. The venue and how to get in will be announced here. [Message us on Instagram](https://www.instagram.com/peoplesuniversityproject/) or [email us](mailto:peoplesuniversity@sfpirg.ca) if you're interested in attending!
+Join us to watch the film and talk through these questions together. The screening runs from 2 to 5 PM at the Multi-Purpose Theater, Room D1375 @ Emily Carr University, 520 E 1st Ave. [Message us on Instagram](https://www.instagram.com/peoplesuniversityproject/) or [email us](mailto:peoplesuniversity@sfpirg.ca) if you're interested in attending!
 
 [More about the film — British Film Institute](https://player.bfi.org.uk/subscription/film/watch-bicycle-thieves-1948-online)
